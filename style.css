@@ -1,0 +1,5 @@
+#grid-container .grid-square:hover{
+    background-color: aqua;
+    color: white;
+    transition: background-color 0.3sec ease;
+}
